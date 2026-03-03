@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threadbase Waitlist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Signup Form Page -->
+        <div id="signup-page" class="page active">
+            <div class="card">
+                <div class="header">
+                    <h1>Join the Threadbase Waitlist</h1>
+                    <p class="subtitle">Be first to replace meetings with smart async threads.</p>
+                </div>
+
+                <form id="waitlist-form">
+                    <div class="form-group">
+                        <label for="email">
+                            <span class="icon">📧</span> Email Address <span class="required">*</span>
+                        </label>
+                        <input type="email" id="email" name="email" required placeholder="you@company.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="firstName">
+                            <span class="icon">👤</span> First Name <span class="required">*</span>
+                        </label>
+                        <input type="text" id="firstName" name="firstName" required placeholder="John">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="companyName">
+                            <span class="icon">🏢</span> Company Name
+                        </label>
+                        <input type="text" id="companyName" name="companyName" placeholder="Acme Inc.">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="teamSize">
+                            <span class="icon">👥</span> Team Size
+                        </label>
+                        <select id="teamSize" name="teamSize">
+                            <option value="" disabled selected>Select team size</option>
+                            <option value="1-5">1-5</option>
+                            <option value="6-15">6-15</option>
+                            <option value="16-50">16-50</option>
+                            <option value="51-200">51-200</option>
+                            <option value="200+">200+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <span class="icon">🔧</span> Current Tools
+                        </label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="tools" value="Slack">
+                                <span class="checkmark"></span>
+                                Slack
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="tools" value="Microsoft Teams">
+                                <span class="checkmark"></span>
+                                Microsoft Teams
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="tools" value="Zoom">
+                                <span class="checkmark"></span>
+                                Zoom
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="tools" value="Loom">
+                                <span class="checkmark"></span>
+                                Loom
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="tools" value="Basecamp">
+                                <span class="checkmark"></span>
+                                Basecamp
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="tools" value="Other">
+                                <span class="checkmark"></span>
+                                Other
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="biggestPain">
+                            <span class="icon">😫</span> Biggest Pain
+                        </label>
+                        <select id="biggestPain" name="biggestPain">
+                            <option value="" disabled selected>Select your biggest pain point</option>
+                            <option value="Too many meetings">Too many meetings</option>
+                            <option value="Slack message overload">Slack message overload</option>
+                            <option value="Timezone coordination issues">Timezone coordination issues</option>
+                            <option value="Decisions made without my input">Decisions made without my input</option>
+                            <option value="Can't find important messages">Can't find important messages</option>
+                            <option value="Always-on pressure / burnout">Always-on pressure / burnout</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Join the Waitlist 🚀
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Thank You Page -->
+        <div id="thankyou-page" class="page">
+            <div class="card thankyou-card">
+                <div class="success-icon">🎉</div>
+                <h1>You're on the list!</h1>
+                <p class="subtitle">
+                    You're #<span id="submission-count" class="highlight">1</span> on the waitlist.<br>
+                    We'll email you when early access opens.
+                </p>
+                <div class="social-share">
+                    <p>Share with your team:</p>
+                    <div class="share-buttons">
+                        <button class="share-btn twitter" onclick="shareTwitter()">𝕏 Twitter</button>
+                        <button class="share-btn linkedin" onclick="shareLinkedIn()">in LinkedIn</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
